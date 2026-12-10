@@ -13,13 +13,6 @@ Solution:
 Sample Exported Detection Rule (KQL — Volumetric Packet Flood)
 
 
-kusto
-NetworkFlow
-| where TimeGenerated > ago(5m)
-| where Protocol in ("UDP", "LDAP")
-| summarize AvgPacketSize = avg(PacketLengthMean), MinPacketLen = min(PacketLengthMin), TotalFlowBytes = sum(FlowBytesPerSec), FlowCount = count() by SrcIP, bin(TimeGenerated, 1m)
-| where MinPacketLen < 50 and TotalFlowBytes > 1000000 and FlowCount > 500
-
 ## Visual Highlights
 
 ### Class Distribution
