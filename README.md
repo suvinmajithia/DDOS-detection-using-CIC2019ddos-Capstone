@@ -10,8 +10,6 @@ Solution:
 
 • SHAP-to-SIEM Rule Translation (SHAP): Used SHAP beeswarm thresholds (Packet Length Min < 50, high Fwd Packets/s, UDP/LDAP protocol spikes) to export ready-to-deploy KQL and Sigma rules mapped to MITRE ATT&CK (T1498, T1498.001, T1498.002, T1499).
 
-Sample Exported Detection Rule (KQL — Volumetric Packet Flood)
-
 
 ## Visual Highlights
 
